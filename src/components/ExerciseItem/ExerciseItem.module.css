@@ -1,0 +1,105 @@
+.exerciseCard{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 20px;
+    margin-bottom: 10px;
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border: 1px solid white;
+    box-shadow: 1px 1px 10px rgba(233, 231, 231, 0.938);
+    cursor: pointer;
+}
+
+.title{
+    text-align: center;
+    color: rgba(250, 253, 252);
+}
+
+.subtitle{
+    color: #7a7d80;
+}
+
+.statsStatic {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.statsStatic span {
+    flex: auto;
+    padding: 6px;
+    background: rgba(94, 204, 241, 0.1);
+    backdrop-filter: blur(2px); 
+    -webkit-backdrop-filter: blur(2px);
+    border: 1px solid #ebe3e3;
+    text-align: center;
+    font-size: 14px;
+    color: white;
+}
+
+.inputGroup{
+    display: flex;
+    flex-direction: column;
+    gap: 5px
+}
+
+.inputGroup label {
+    color: white;
+}
+
+.inputGroup input{
+    flex: 1 1 auto;
+    min-width: 80px;
+    padding: 6px;
+    background: transparent;
+    border-radius: 6px;
+    border: 1px solid white;
+    text-align: start;
+    font-size: 14px;
+    color: white;
+}
+
+.inputGroup input::placeholder{
+    color: rgb(178, 166, 166);
+    opacity: 1;
+}
+
+.inputGroup input:focus{
+    outline: none;
+    background: #fdfdfd;
+    color: black;
+     
+}
+
+.actions{
+    margin-top: 10px;    
+    display: flex;
+    justify-content: space-between;
+}
+
+.actionButton{
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+}
+
+.actions button {
+    transition: all 0.2s ease;
+  }
+
+.actions button:nth-child(1):hover {
+    background-color: #c2f1c6;
+    transform: translateY(-1px);
+  }
+  
+  .actions button:nth-child(2):hover {
+    background-color: #eebdba;
+    transform: translateY(-1px);
+  }
+  
+  .actions button:nth-child(3):hover {
+    background-color: #e8eec1;
+    transform: translateY(-1px);
+  }

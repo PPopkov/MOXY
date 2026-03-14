@@ -1,0 +1,153 @@
+.header {
+  padding: 10px 10px;
+  max-width: 1440px;
+  width: 100%;
+  max-height: 150px;
+  height: 100%;
+  background-color: rgba(221, 221, 221, 0);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.logo {
+  display: flex;
+  color: white;
+  align-items: center;
+  gap: 3px;
+  animation: bounceDrop 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.logoImg {
+  width: 80px;
+  height: 90px;
+  color: white;
+}
+
+.navigation {
+  max-width: 370px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  animation: bounceDrop 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.link {
+  display: flex;
+  gap: 3px;
+  color: white;
+  text-decoration: none;
+}
+
+.link:hover {
+  transition: transform 0.6s ease;
+  transform: scale(1.10);
+}
+
+.mobileNav {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .header {
+    justify-content: center;
+    padding: 10px 20px;
+  }
+  
+  .navigation {
+    display: none;
+  }
+  
+  .mobileNav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    background: rgba(28, 28, 30, );
+    backdrop-filter: blur(10px);
+    border-top: 1px solid #ffffff;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 1000;
+    animation: slideUp 0.3s ease;
+  }
+  
+  .mobileLink {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #8E8E93;
+    text-decoration: none;
+    font-size: 10px;
+    gap: 4px;
+    transition: all 0.3s ease;
+  }
+  
+  .mobileLink:hover {
+    color: #FF3B30;
+    transform: scale(1.10);
+  }
+  
+  .mobileLink.active {
+    color: #FF3B30;
+  }
+  
+  .icon {
+    color: wheat;
+    font-size: 22px;
+    line-height: 1;
+  }
+
+  .iconImg {
+    filter: brightness(0) invert(1);
+    width: 24px;
+    height: 24px;
+  }
+  
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounceDrop {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(10px);
+  }
+  85% {
+    transform: translateY(-5px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.button {
+  padding: 15px 20px;
+  cursor: pointer;
+  color: black;
+  border-radius: 15px;
+  background-color: white;
+  border: none;
+  animation: bounceDrop 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.button:hover {
+  transition: transform 0.6s ease;
+  transform: scale(1.10);
+}

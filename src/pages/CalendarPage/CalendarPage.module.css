@@ -1,0 +1,100 @@
+.calendarPageWrapper {
+  width: 100%;
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  background-image: url("/images/bgcalendar.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.title {
+  font-size: 35px;
+  color: whitesmoke;
+}
+
+.calendarWrapper {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  backdrop-filter: blur(5px);
+  border: 1px solid whitesmoke;
+  display: flex;
+  flex-direction: column;
+}
+
+.calendarWrapper :global(.react-calendar__viewContainer) {
+  height: 100%;
+}
+
+.calendarWrapper :global(.react-calendar__month-view) {
+  height: 100%;
+}
+
+.calendarWrapper :global(.react-calendar__month-view > div) {
+    height: 100%;
+    align-items: stretch !important;
+}
+
+.calendarWrapper :global(.react-calendar__month-view > div > div) {
+    display: flex;
+    flex-direction: column;
+  }
+
+.calendarWrapper :global(.react-calendar__month-view__weekdays) {
+  color: whitesmoke;
+}
+
+.calendarWrapper :global(.react-calendar__month-view__days) {
+height: 100%;
+}
+
+.calendarWrapper :global(.react-calendar__month-view__days button) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid whitesmoke;
+  color: whitesmoke;
+}
+
+.calendarWrapper :global(.react-calendar__month-view__days button:hover) {
+  background-color: rgba(235, 225, 225, 0.1);
+  transform: scale(1.05);
+  transition: all 0.2s ease;
+}
+
+.calendarWrapper :global(.react-calendar__month-view__days button.react-calendar__month-view__days__day--weekend) {
+    color: rgb(240, 49, 49);
+  }
+
+  .calendarWrapper :global(.react-calendar__tile--now) {
+    background-color: rgba(127, 199, 227, 0.6);
+  }
+
+.calendarWrapper :global(.react-calendar__navigation),
+.calendarWrapper :global(.react-calendar__navigation button),
+.calendarWrapper :global(.react-calendar__navigation__label) {
+  border: 1px solid whitesmoke;
+  color: whitesmoke;
+  margin-bottom: 0;
+  height: 5vh;
+}
+
+.calendarWrapper :global(.react-calendar__navigation button:hover),
+.calendarWrapper :global(.react-calendar__navigation__label:hover) {
+  background-color: rgb(255, 255, 255, 0.4);
+  color: rgb(10, 7, 7);
+}
+
+.completedDay {
+    background: linear-gradient(145deg, rgba(76,175,80,0.3), rgba(0, 255, 8, 0.757));
+    border: 2px solid #4CAF50;
+  }
+  
+  .plannedDay {
+    background: linear-gradient(145deg, rgba(76,175,80,0.3), rgb(221, 255, 0));
+    color: black 
+  }

@@ -1,0 +1,83 @@
+.card {
+    width: 100%;
+    max-width: 380px;
+    background: rgba(210, 211, 231);
+    border-radius: 20px;
+    overflow: hidden;
+    color: #000100;
+  }
+
+  .card:hover{
+    box-shadow: 0 0 15px 5px rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: transform 0.6s ease;
+    transform: scale(1.05); 
+}
+  
+  .title {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 900;
+    margin: 0;
+    padding: 24px 24px;
+    background: linear-gradient(to bottom, rgba(236, 238, 250), transparent);
+  }
+  
+  .cardMedia {
+    width: 100%;
+    height: 320px;
+    position: relative;
+    background: rgba(236, 238, 250);
+  }
+  
+  .cardMedia video,
+  .cardMedia img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  
+  .description {
+    text-align: center;
+    font-size: 15px;
+    color: #030305;
+    margin: 16px 24px 24px;
+    font-weight: 400;
+  }
+  
+  .button {
+    width: calc(100% - 48px);
+    margin: 0 24px 24px;
+    padding: 16px;
+    background: #fd7a68;
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .button:hover {
+    background: #eb4b36;
+    transform: translateY(-2px);
+  }
+  
+  .button:active {
+    transform: translateY(0);
+  }
+  
+
+  .cardMedia:empty::before {
+    content: "Изображение упражнения";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-size: 18px;
+    background: #1a1a1a;
+  }

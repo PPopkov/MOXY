@@ -1,0 +1,172 @@
+.widgetContainer {
+  max-width: 300px;
+  width: 100%;
+}
+
+.widgetContainer.expanded {
+  border-radius: 15px 15px 0 0;
+  overflow: hidden;
+}
+
+.widgetCollapsed {
+  padding: 10px 10px;
+  max-width: 300px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: #e3e3e7;
+  border-radius: 15px;
+  color: #363b42;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+.widgetContainer.expanded .widgetCollapsed {
+  border-radius: 15px 15px 0 0;
+}
+
+.widgetCollapsedIcon > img {
+  max-width: 40px;
+  width: 100%;
+  max-height: 40px;
+  height: 100%;
+}
+
+.widgetCollapsedTitle {
+  font-size: 40px;
+}
+
+.widgetCollapsed:hover {
+    background: radial-gradient(
+        circle at top right,
+        rgba(255, 255, 255, 0.1) 10%,
+        transparent 50%
+      ),
+      linear-gradient(
+        to right,
+        rgb(20, 18, 18) 10%,
+        rgb(42, 40, 40) 80%
+      );
+  color: #6393d6;
+  cursor: pointer;
+}
+
+.noGoal {
+  padding: 20px;
+  max-width: 300px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #e3e3e7;
+  border-radius: 0px 0px 15px 15px;
+}
+
+.noGoalInfo {
+  text-align: center;
+  font-size: 20px;
+  color: #4e5461;
+}
+
+.addGoal {
+  background-color: whitesmoke;
+  color: #6393d6;
+  border-radius: 15px;
+  padding: 10px 20px;
+  margin-top: 50px;
+  border: none;
+  cursor: pointer;
+}
+
+.addGoal:hover {
+  transition: transform 0.2s ease-in-out;
+  transform: scale(1.05);
+}
+
+.containerForm ,.viewGoal {
+  padding: 20px;
+  max-width: 300px;
+  width: 100%;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background-color: #e3e3e7;
+  border-radius: 0px 0px 15px 15px;
+}
+
+.editForm, .goalStats {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.editFormInput {
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+}
+
+.formActions, .goalActions {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.editFormInputSubmit, .editFormInputCancel, .goalDelete, .goalEdit{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    background-color: whitesmoke;
+    cursor: pointer;
+}
+
+.editFormInputSubmit:hover:not(:disabled){
+    background-color: rgb(114, 248, 121, 0.5);
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.05);
+}
+
+
+.editFormInputCancel:hover{
+    background-color: rgba(41, 35, 35, 0.5);
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.05);
+}
+
+.goalEdit:hover{
+    background-color: rgba(233, 239, 132, 0.5);
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.05);
+}
+
+.goalDelete:hover{
+    background-color: rgba(238, 135, 135, 0.5);
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.05);
+}
+
+.viewGoalTitle{
+    font-size: 20px;
+    color: #4e5461;
+}
+
+.statItem{
+    padding: 10px 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: whitesmoke;
+    border-radius: 15px;
+}
+
+

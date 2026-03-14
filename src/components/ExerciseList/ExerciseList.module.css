@@ -1,0 +1,22 @@
+.exercises{
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 25px;
+    animation: gridReveal 2s ease forwards;
+}
+
+@keyframes gridReveal {
+    from {
+      opacity: 0;
+      gap: 0;
+      grid-template-columns: repeat(auto-fill, minmax(0, 1fr));
+    }
+    to {
+      opacity: 1;
+      gap: 30px;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+  }
